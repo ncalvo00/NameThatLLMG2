@@ -1,0 +1,12 @@
+{
+  "model": "tfidf_char15_word12_logreg",
+  "fold_scores": [
+    0.2946,
+    0.3315,
+    0.3093,
+    0.3093,
+    0.3167
+  ],
+  "mean": 0.3122,
+  "oof_balanced_accuracy": 0.3123
+}
