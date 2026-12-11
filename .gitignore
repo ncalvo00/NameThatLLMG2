@@ -231,3 +231,4 @@ kaggle.json
 submission.parquet
 reports/tmp_embeddings/
 *.npz
+reports/tmp_lora/
