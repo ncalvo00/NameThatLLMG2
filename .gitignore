@@ -226,3 +226,6 @@ __marimo__/
 data/
 kaggle.json
 .env
+
+# Salidas locales de entrega
+submission.parquet
