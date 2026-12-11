@@ -229,3 +229,5 @@ kaggle.json
 
 # Salidas locales de entrega
 submission.parquet
+reports/tmp_embeddings/
+*.npz
