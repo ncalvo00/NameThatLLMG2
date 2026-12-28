@@ -1,0 +1,440 @@
+{
+  "n_evaluated": 2699,
+  "n_classes": 18,
+  "full_oof": true,
+  "input_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+  "sklearn_version": "1.9.1",
+  "configuration": {
+    "weight_encoder": 0.3,
+    "geometric_power": 0.5,
+    "repeat_penalty": 2.0
+  },
+  "notes": [
+    "V4 configuration selected exploratorily on fold 0, using mean of complete-fold score and mean simulated-imbalance score; folds 1\u20134 evaluated after pilot selection.",
+    "The overall OOF includes pilot fold 0; this is not a new untouched external test. V4 development follows inspection of V3 results.",
+    "Stress scenarios are synthetic and not official Kaggle metrics. No true validation prompt IDs or labels used to infer validation clusters or assign classes."
+  ],
+  "folds": [
+    {
+      "fold": 0,
+      "n": 540,
+      "threshold": 0.95,
+      "prediction_sha256": "9b308028a47f541b16cca0a184ffe00ecaba0967de0d1b3d45a8d42060b04487",
+      "full": {
+        "baseline": 0.3814814814814815,
+        "encoder": 0.29629629629629634,
+        "independent_blend": 0.4037037037037037,
+        "v3": 0.5592592592592591,
+        "v4": 0.5962962962962962
+      },
+      "stress_mean": {
+        "baseline": 0.3849475749922701,
+        "encoder": 0.28323414314566375,
+        "independent_blend": 0.398645512991095,
+        "v3": 0.4618477726326826,
+        "v4": 0.4836061648180566
+      },
+      "scenarios": [
+        {
+          "scenario": 0,
+          "n": 540,
+          "scores": {
+            "baseline": 0.3814814814814815,
+            "encoder": 0.29629629629629634,
+            "independent_blend": 0.4037037037037037,
+            "v3": 0.5592592592592591,
+            "v4": 0.5962962962962962
+          }
+        },
+        {
+          "scenario": 1,
+          "n": 352,
+          "scores": {
+            "baseline": 0.3591934325838426,
+            "encoder": 0.2776648159417301,
+            "independent_blend": 0.3885691538949121,
+            "v3": 0.44897404414461684,
+            "v4": 0.4739401699095537
+          }
+        },
+        {
+          "scenario": 2,
+          "n": 309,
+          "scores": {
+            "baseline": 0.3813400945584854,
+            "encoder": 0.27962021482136423,
+            "independent_blend": 0.3953102665746344,
+            "v3": 0.4516881479525158,
+            "v4": 0.47877211655947277
+          }
+        },
+        {
+          "scenario": 3,
+          "n": 340,
+          "scores": {
+            "baseline": 0.3884125553158684,
+            "encoder": 0.27187608887744114,
+            "independent_blend": 0.3879760473793604,
+            "v3": 0.46327977040113627,
+            "v4": 0.48784632115937065
+          }
+        },
+        {
+          "scenario": 4,
+          "n": 335,
+          "scores": {
+            "baseline": 0.4108442175108842,
+            "encoder": 0.3037754529421196,
+            "independent_blend": 0.422726584115473,
+            "v3": 0.48344912803246143,
+            "v4": 0.49386605164382946
+          }
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "n": 540,
+      "threshold": 0.96,
+      "prediction_sha256": "6d1f6c9e6d8eaa6418b50c5fdd3d872a816cac87158f992c0a0a05e1fcc2afc3",
+      "full": {
+        "baseline": 0.3666666666666667,
+        "encoder": 0.3037037037037037,
+        "independent_blend": 0.4000000000000001,
+        "v3": 0.4759259259259259,
+        "v4": 0.4981481481481482
+      },
+      "stress_mean": {
+        "baseline": 0.37378032451129917,
+        "encoder": 0.31294426029824957,
+        "independent_blend": 0.4004897632722256,
+        "v3": 0.4329520085871968,
+        "v4": 0.45115906889231316
+      },
+      "scenarios": [
+        {
+          "scenario": 0,
+          "n": 540,
+          "scores": {
+            "baseline": 0.3666666666666667,
+            "encoder": 0.3037037037037037,
+            "independent_blend": 0.4000000000000001,
+            "v3": 0.4759259259259259,
+            "v4": 0.4981481481481482
+          }
+        },
+        {
+          "scenario": 1,
+          "n": 364,
+          "scores": {
+            "baseline": 0.37304627294293646,
+            "encoder": 0.3127323363399295,
+            "independent_blend": 0.4146378122431872,
+            "v3": 0.4116026007224048,
+            "v4": 0.45128112231412554
+          }
+        },
+        {
+          "scenario": 2,
+          "n": 280,
+          "scores": {
+            "baseline": 0.3714444324738443,
+            "encoder": 0.3335524950721029,
+            "independent_blend": 0.4218050800567141,
+            "v3": 0.41435933347698056,
+            "v4": 0.42846266236789116
+          }
+        },
+        {
+          "scenario": 3,
+          "n": 336,
+          "scores": {
+            "baseline": 0.3688547939898722,
+            "encoder": 0.3023895898156007,
+            "independent_blend": 0.37446697093262155,
+            "v3": 0.4840407939813505,
+            "v4": 0.4861663955108138
+          }
+        },
+        {
+          "scenario": 4,
+          "n": 335,
+          "scores": {
+            "baseline": 0.3817757986385437,
+            "encoder": 0.3031026199653651,
+            "independent_blend": 0.39104918985637943,
+            "v3": 0.4218053061680513,
+            "v4": 0.4387260953764222
+          }
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "n": 540,
+      "threshold": 0.95,
+      "prediction_sha256": "7818ba6f397d7d9ae44577ac36ebde115518d1349cb7273588e7010f90f6eecb",
+      "full": {
+        "baseline": 0.38148148148148153,
+        "encoder": 0.2888888888888889,
+        "independent_blend": 0.38148148148148153,
+        "v3": 0.5203703703703703,
+        "v4": 0.5444444444444444
+      },
+      "stress_mean": {
+        "baseline": 0.3773957949797858,
+        "encoder": 0.29710372674989033,
+        "independent_blend": 0.3771701159832261,
+        "v3": 0.43264354422657525,
+        "v4": 0.43897380365715066
+      },
+      "scenarios": [
+        {
+          "scenario": 0,
+          "n": 540,
+          "scores": {
+            "baseline": 0.38148148148148153,
+            "encoder": 0.2888888888888889,
+            "independent_blend": 0.38148148148148153,
+            "v3": 0.5203703703703703,
+            "v4": 0.5444444444444444
+          }
+        },
+        {
+          "scenario": 1,
+          "n": 363,
+          "scores": {
+            "baseline": 0.3498841063095449,
+            "encoder": 0.3054229123161871,
+            "independent_blend": 0.36475019971365,
+            "v3": 0.4379102622523675,
+            "v4": 0.42979934809613174
+          }
+        },
+        {
+          "scenario": 2,
+          "n": 295,
+          "scores": {
+            "baseline": 0.38841977587892623,
+            "encoder": 0.2969616724355287,
+            "independent_blend": 0.3851109366305445,
+            "v3": 0.4006962167583083,
+            "v4": 0.41597236762269435
+          }
+        },
+        {
+          "scenario": 3,
+          "n": 345,
+          "scores": {
+            "baseline": 0.35902032568242803,
+            "encoder": 0.2810558253384828,
+            "independent_blend": 0.36020062686272925,
+            "v3": 0.4234158726100835,
+            "v4": 0.4366960564785027
+          }
+        },
+        {
+          "scenario": 4,
+          "n": 331,
+          "scores": {
+            "baseline": 0.4122589720482441,
+            "encoder": 0.30497449690936285,
+            "independent_blend": 0.39861870072598043,
+            "v3": 0.46855182528554173,
+            "v4": 0.4734274424312739
+          }
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "n": 539,
+      "threshold": 0.96,
+      "prediction_sha256": "ca827a82eb41784f490da30632c3aa8fa45e1ffb0a7572f660b2710686ad01dd",
+      "full": {
+        "baseline": 0.40197956577266925,
+        "encoder": 0.3242017879948914,
+        "independent_blend": 0.39821200510855687,
+        "v3": 0.5672413793103448,
+        "v4": 0.5634738186462324
+      },
+      "stress_mean": {
+        "baseline": 0.3984831838680919,
+        "encoder": 0.3314699947441626,
+        "independent_blend": 0.40396194661202167,
+        "v3": 0.477172268502592,
+        "v4": 0.4773238029825406
+      },
+      "scenarios": [
+        {
+          "scenario": 0,
+          "n": 539,
+          "scores": {
+            "baseline": 0.40197956577266925,
+            "encoder": 0.3242017879948914,
+            "independent_blend": 0.39821200510855687,
+            "v3": 0.5672413793103448,
+            "v4": 0.5634738186462324
+          }
+        },
+        {
+          "scenario": 1,
+          "n": 353,
+          "scores": {
+            "baseline": 0.3893364172953545,
+            "encoder": 0.315842797800273,
+            "independent_blend": 0.3983521294203343,
+            "v3": 0.4875538064782916,
+            "v4": 0.4630788628741845
+          }
+        },
+        {
+          "scenario": 2,
+          "n": 290,
+          "scores": {
+            "baseline": 0.3999595823280034,
+            "encoder": 0.31675626057935996,
+            "independent_blend": 0.3856861013147562,
+            "v3": 0.44551182302644293,
+            "v4": 0.4418928956575155
+          }
+        },
+        {
+          "scenario": 3,
+          "n": 330,
+          "scores": {
+            "baseline": 0.4343555867333195,
+            "encoder": 0.34131522369774564,
+            "independent_blend": 0.440920455995394,
+            "v3": 0.49894671789533174,
+            "v4": 0.4973553503796348
+          }
+        },
+        {
+          "scenario": 4,
+          "n": 334,
+          "scores": {
+            "baseline": 0.37028114911569016,
+            "encoder": 0.35196569689927176,
+            "independent_blend": 0.3908890997176021,
+            "v3": 0.4766767266103015,
+            "v4": 0.5069681030188277
+          }
+        }
+      ]
+    },
+    {
+      "fold": 4,
+      "n": 540,
+      "threshold": 0.95,
+      "prediction_sha256": "3a1d8f95aa2bb20fc10e93f51d28663d92d9f67f76961d236a91077a763e36c5",
+      "full": {
+        "baseline": 0.3703703703703704,
+        "encoder": 0.30925925925925934,
+        "independent_blend": 0.3907407407407408,
+        "v3": 0.5166666666666667,
+        "v4": 0.5388888888888889
+      },
+      "stress_mean": {
+        "baseline": 0.37652383008264634,
+        "encoder": 0.31314605382813276,
+        "independent_blend": 0.39426235294554746,
+        "v3": 0.4545985108873576,
+        "v4": 0.48503243214644226
+      },
+      "scenarios": [
+        {
+          "scenario": 0,
+          "n": 540,
+          "scores": {
+            "baseline": 0.3703703703703704,
+            "encoder": 0.30925925925925934,
+            "independent_blend": 0.3907407407407408,
+            "v3": 0.5166666666666667,
+            "v4": 0.5388888888888889
+          }
+        },
+        {
+          "scenario": 1,
+          "n": 350,
+          "scores": {
+            "baseline": 0.3555833506796106,
+            "encoder": 0.297965254898727,
+            "independent_blend": 0.3468457905046757,
+            "v3": 0.415751017151768,
+            "v4": 0.44543971248433134
+          }
+        },
+        {
+          "scenario": 2,
+          "n": 294,
+          "scores": {
+            "baseline": 0.39937114542377694,
+            "encoder": 0.33307833329763153,
+            "independent_blend": 0.4338540953307035,
+            "v3": 0.5005534967523272,
+            "v4": 0.5085474602287469
+          }
+        },
+        {
+          "scenario": 3,
+          "n": 333,
+          "scores": {
+            "baseline": 0.38559470010619434,
+            "encoder": 0.31862611632726573,
+            "independent_blend": 0.40945164881946494,
+            "v3": 0.47027674858134627,
+            "v4": 0.5399325876337371
+          }
+        },
+        {
+          "scenario": 4,
+          "n": 337,
+          "scores": {
+            "baseline": 0.36554612412100335,
+            "encoder": 0.30291451078890697,
+            "independent_blend": 0.38689787712734575,
+            "v3": 0.4318127810639888,
+            "v4": 0.44620996823895376
+          }
+        }
+      ]
+    }
+  ],
+  "oof": {
+    "baseline": 0.38040765597812576,
+    "encoder": 0.30449913000248574,
+    "independent_blend": 0.39485210042257024,
+    "v3": 0.527882177479493,
+    "v4": 0.5482525478498634
+  },
+  "mean_folds": {
+    "baseline": 0.3803959131545339,
+    "encoder": 0.30446998722860796,
+    "independent_blend": 0.3948275862068966,
+    "v3": 0.5278927203065134,
+    "v4": 0.548250319284802
+  },
+  "mean_new_folds": {
+    "baseline": 0.380124521072797,
+    "encoder": 0.30651340996168586,
+    "independent_blend": 0.39260855683269485,
+    "v3": 0.5200510855683269,
+    "v4": 0.5362388250319284
+  },
+  "mean_stress": {
+    "baseline": 0.38222614168681873,
+    "encoder": 0.3075796357532198,
+    "independent_blend": 0.39490593836082316,
+    "v3": 0.4518428209672808,
+    "v4": 0.4672190544993007
+  },
+  "mean_new_stress": {
+    "baseline": 0.3815457833604558,
+    "encoder": 0.3136660089051088,
+    "independent_blend": 0.39397104470325517,
+    "v3": 0.4493415830509304,
+    "v4": 0.46312227691961166
+  },
+  "elapsed_seconds": 6.9
+}

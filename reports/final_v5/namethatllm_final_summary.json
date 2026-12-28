@@ -1,0 +1,68 @@
+{
+  "n_train": 2699,
+  "n_test": 3,
+  "n_classes": 18,
+  "data_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+  "test_sha256": "4545aa3a3459f4c0724f97ad5bd06c4caa3506bdfea5fab905e8203184fc0c57",
+  "models": {
+    "deberta": "microsoft/deberta-v3-base",
+    "qwen": "Qwen/Qwen2.5-1.5B",
+    "qwen_layers": [
+      14,
+      21,
+      28
+    ]
+  },
+  "config": {
+    "epochs": 4,
+    "seed": 42,
+    "max_len": 448,
+    "batch": 8,
+    "accum": 2,
+    "qwen_max_len": 384,
+    "qwen_batch": 8,
+    "embedding_weight": 0.2,
+    "embedding_mode": "average",
+    "power": 0.5,
+    "penalty": 2.0
+  },
+  "inferred_test_groups": 2,
+  "threshold": 0.96,
+  "train_history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.692278819323997
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.036118746509213
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.682700357140874
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.4890541705859484
+    }
+  ],
+  "seconds": {
+    "classical": 15.5,
+    "deberta": 312.1,
+    "qwen_embeddings": 107.8,
+    "regressions": 41.9,
+    "total": 616.9
+  },
+  "gpu": "Tesla T4",
+  "torch_version": "2.11.0+cu130",
+  "transformers_version": "4.57.6",
+  "sklearn_version": "1.6.1",
+  "submission_sha256": "0d135ca201e2944ed92156883d063d23f9c80f867c446d63600b97103487735a",
+  "historical_validation": {
+    "oof_v5": 0.6478846631866766,
+    "mean_folds_1_4": 0.645992975734355,
+    "mean_simulated_imbalance": 0.5582027637585381,
+    "note": "Resultados de validaci\u00f3n previa, no evaluados en este entrenamiento final."
+  },
+  "note": "Sin etiquetas de test, no se calcula balanced accuracy oficial. Si n_test=3, se trata de la muestra visible."
+}

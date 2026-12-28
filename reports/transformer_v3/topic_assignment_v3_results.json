@@ -1,0 +1,250 @@
+{
+  "weight_encoder": 0.3,
+  "penalty": 2.0,
+  "seed": 42,
+  "runs": [
+    {
+      "fold": 1,
+      "threshold": 0.96,
+      "threshold_fit_training": {
+        "0.88": 0.3671291355389541,
+        "0.9": 0.5579641847313855,
+        "0.91": 0.6939820742637645,
+        "0.92": 0.75727629619602,
+        "0.93": 0.8683431952662722,
+        "0.94": 0.9397089397089398,
+        "0.95": 0.981018981018981,
+        "0.96": 1.0,
+        "0.97": 0.9659090909090909,
+        "0.98": 0.6692913385826772
+      },
+      "scenarios": [
+        {
+          "scenario": "fold_completo",
+          "n": 540,
+          "baseline": 0.3666666666666667,
+          "independent_blend": 0.4000000000000001,
+          "v3": 0.4759259259259259,
+          "clustering_pairwise_f1_diagnostic": 0.9484295415959253
+        },
+        {
+          "scenario": "desbalance_simulado_1",
+          "n": 364,
+          "baseline": 0.37304627294293646,
+          "independent_blend": 0.4146378122431872,
+          "v3": 0.4116026007224048,
+          "clustering_pairwise_f1_diagnostic": 0.934622467771639
+        },
+        {
+          "scenario": "desbalance_simulado_2",
+          "n": 280,
+          "baseline": 0.3714444324738443,
+          "independent_blend": 0.4218050800567141,
+          "v3": 0.41435933347698056,
+          "clustering_pairwise_f1_diagnostic": 0.9066666666666666
+        },
+        {
+          "scenario": "desbalance_simulado_3",
+          "n": 336,
+          "baseline": 0.3688547939898722,
+          "independent_blend": 0.37446697093262155,
+          "v3": 0.4840407939813505,
+          "clustering_pairwise_f1_diagnostic": 0.9360288008861811
+        },
+        {
+          "scenario": "desbalance_simulado_4",
+          "n": 335,
+          "baseline": 0.3817757986385437,
+          "independent_blend": 0.39104918985637943,
+          "v3": 0.4218053061680513,
+          "clustering_pairwise_f1_diagnostic": 0.9667979741136747
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "threshold": 0.95,
+      "threshold_fit_training": {
+        "0.88": 0.3855082659162856,
+        "0.9": 0.5588697017268446,
+        "0.91": 0.6861313868613139,
+        "0.92": 0.7714132762312634,
+        "0.93": 0.880760790051207,
+        "0.94": 0.9540845391363791,
+        "0.95": 0.986531243100022,
+        "0.96": 0.9659090909090909,
+        "0.97": 0.9042553191489362,
+        "0.98": 0.5862068965517241
+      },
+      "scenarios": [
+        {
+          "scenario": "fold_completo",
+          "n": 540,
+          "baseline": 0.38148148148148153,
+          "independent_blend": 0.38148148148148153,
+          "v3": 0.5203703703703703,
+          "clustering_pairwise_f1_diagnostic": 0.971313312415957
+        },
+        {
+          "scenario": "desbalance_simulado_1",
+          "n": 363,
+          "baseline": 0.3498841063095449,
+          "independent_blend": 0.36475019971365,
+          "v3": 0.4379102622523675,
+          "clustering_pairwise_f1_diagnostic": 0.971072319201995
+        },
+        {
+          "scenario": "desbalance_simulado_2",
+          "n": 295,
+          "baseline": 0.38841977587892623,
+          "independent_blend": 0.3851109366305445,
+          "v3": 0.4006962167583083,
+          "clustering_pairwise_f1_diagnostic": 0.9846153846153847
+        },
+        {
+          "scenario": "desbalance_simulado_3",
+          "n": 345,
+          "baseline": 0.35902032568242803,
+          "independent_blend": 0.36020062686272925,
+          "v3": 0.4234158726100835,
+          "clustering_pairwise_f1_diagnostic": 0.9712389380530974
+        },
+        {
+          "scenario": "desbalance_simulado_4",
+          "n": 331,
+          "baseline": 0.4122589720482441,
+          "independent_blend": 0.39861870072598043,
+          "v3": 0.46855182528554173,
+          "clustering_pairwise_f1_diagnostic": 0.9785202863961814
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "threshold": 0.96,
+      "threshold_fit_training": {
+        "0.88": 0.35218093699515346,
+        "0.9": 0.5145631067961165,
+        "0.91": 0.6680208937899014,
+        "0.92": 0.7634698275862069,
+        "0.93": 0.8600521544765926,
+        "0.94": 0.9596554850407978,
+        "0.95": 0.994413407821229,
+        "0.96": 1.0,
+        "0.97": 0.9042553191489362,
+        "0.98": 0.5214723926380368
+      },
+      "scenarios": [
+        {
+          "scenario": "fold_completo",
+          "n": 539,
+          "baseline": 0.40197956577266925,
+          "independent_blend": 0.39821200510855687,
+          "v3": 0.5672413793103448,
+          "clustering_pairwise_f1_diagnostic": 0.9657866948257656
+        },
+        {
+          "scenario": "desbalance_simulado_1",
+          "n": 353,
+          "baseline": 0.3893364172953545,
+          "independent_blend": 0.3983521294203343,
+          "v3": 0.4875538064782916,
+          "clustering_pairwise_f1_diagnostic": 0.9621062992125984
+        },
+        {
+          "scenario": "desbalance_simulado_2",
+          "n": 290,
+          "baseline": 0.3999595823280034,
+          "independent_blend": 0.3856861013147562,
+          "v3": 0.44551182302644293,
+          "clustering_pairwise_f1_diagnostic": 0.9774436090225563
+        },
+        {
+          "scenario": "desbalance_simulado_3",
+          "n": 330,
+          "baseline": 0.4343555867333195,
+          "independent_blend": 0.440920455995394,
+          "v3": 0.49894671789533174,
+          "clustering_pairwise_f1_diagnostic": 0.9351955307262569
+        },
+        {
+          "scenario": "desbalance_simulado_4",
+          "n": 334,
+          "baseline": 0.37028114911569016,
+          "independent_blend": 0.3908890997176021,
+          "v3": 0.4766767266103015,
+          "clustering_pairwise_f1_diagnostic": 0.9755011135857461
+        }
+      ]
+    },
+    {
+      "fold": 4,
+      "threshold": 0.95,
+      "threshold_fit_training": {
+        "0.88": 0.4280821917808219,
+        "0.9": 0.623894468595413,
+        "0.91": 0.7448728465955702,
+        "0.92": 0.8134936021713842,
+        "0.93": 0.9093501247475347,
+        "0.94": 0.9732692092607091,
+        "0.95": 0.9962825278810409,
+        "0.96": 0.9659090909090909,
+        "0.97": 0.9042553191489362,
+        "0.98": 0.5120481927710844
+      },
+      "scenarios": [
+        {
+          "scenario": "fold_completo",
+          "n": 540,
+          "baseline": 0.3703703703703704,
+          "independent_blend": 0.3907407407407408,
+          "v3": 0.5166666666666667,
+          "clustering_pairwise_f1_diagnostic": 0.9873138444567016
+        },
+        {
+          "scenario": "desbalance_simulado_1",
+          "n": 350,
+          "baseline": 0.3555833506796106,
+          "independent_blend": 0.3468457905046757,
+          "v3": 0.415751017151768,
+          "clustering_pairwise_f1_diagnostic": 0.991336308742452
+        },
+        {
+          "scenario": "desbalance_simulado_2",
+          "n": 294,
+          "baseline": 0.39937114542377694,
+          "independent_blend": 0.4338540953307035,
+          "v3": 0.5005534967523272,
+          "clustering_pairwise_f1_diagnostic": 0.9928758905136857
+        },
+        {
+          "scenario": "desbalance_simulado_3",
+          "n": 333,
+          "baseline": 0.38559470010619434,
+          "independent_blend": 0.40945164881946494,
+          "v3": 0.47027674858134627,
+          "clustering_pairwise_f1_diagnostic": 0.9973814372999709
+        },
+        {
+          "scenario": "desbalance_simulado_4",
+          "n": 337,
+          "baseline": 0.36554612412100335,
+          "independent_blend": 0.38689787712734575,
+          "v3": 0.4318127810639888,
+          "clustering_pairwise_f1_diagnostic": 0.9966178128523112
+        }
+      ]
+    }
+  ],
+  "note": "Fold 0 usado para elegir la configuraci\u00f3n. Los folds 1\u20134 se eval\u00faan sin modificar los par\u00e1metros V3. Los escenarios desbalanceados son simulados.",
+  "mean_full": {
+    "baseline": 0.380124521072797,
+    "independent_blend": 0.39260855683269485,
+    "v3": 0.5200510855683269
+  },
+  "mean_stress": {
+    "baseline": 0.3815457833604558,
+    "independent_blend": 0.39397104470325517,
+    "v3": 0.4493415830509304
+  }
+}

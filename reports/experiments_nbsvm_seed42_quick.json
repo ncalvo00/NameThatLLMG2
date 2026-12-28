@@ -1,0 +1,50 @@
+{
+  "seed": 42,
+  "n_splits": 5,
+  "data_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+  "sklearn_version": "1.8.0",
+  "elapsed_seconds": 32.9,
+  "note": "Exploratory; model and blend comparisons on these same folds may be optimistic.",
+  "models": {
+    "blend_nbsvm_C0.3": {
+      "mean": 0.37605363984674317,
+      "folds": [
+        0.37605363984674317
+      ],
+      "oof_balanced_accuracy": 0.37605363984674317,
+      "n_oof": 539
+    },
+    "blend_nbsvm_C1.0": {
+      "mean": 0.3742017879948914,
+      "folds": [
+        0.3742017879948914
+      ],
+      "oof_balanced_accuracy": 0.3742017879948914,
+      "n_oof": 539
+    },
+    "referencia_tfidf_estilo_svc": {
+      "mean": 0.36864623243933586,
+      "folds": [
+        0.36864623243933586
+      ],
+      "oof_balanced_accuracy": 0.36864623243933586,
+      "n_oof": 539
+    },
+    "nbsvm_C0.3": {
+      "mean": 0.36494252873563215,
+      "folds": [
+        0.36494252873563215
+      ],
+      "oof_balanced_accuracy": 0.36494252873563215,
+      "n_oof": 539
+    },
+    "nbsvm_C1.0": {
+      "mean": 0.35932311621966795,
+      "folds": [
+        0.35932311621966795
+      ],
+      "oof_balanced_accuracy": 0.35932311621966795,
+      "n_oof": 539
+    }
+  }
+}
