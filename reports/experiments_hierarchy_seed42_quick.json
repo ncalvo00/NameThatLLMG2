@@ -1,0 +1,75 @@
+{
+  "seed": 42,
+  "n_splits": 5,
+  "data_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+  "sklearn_version": "1.8.0",
+  "elapsed_seconds": 15.4,
+  "family_balanced_accuracy_mean": 0.4806916480238628,
+  "note": "Exploratory: selecting a configuration on these folds may be optimistic.",
+  "models": {
+    "refuerzo_familia_0.2": {
+      "mean": 0.36877394636015326,
+      "folds": [
+        0.36877394636015326
+      ],
+      "oof_balanced_accuracy": 0.36877394636015326,
+      "n_oof": 539
+    },
+    "blend_jerarquico_0.4": {
+      "mean": 0.3686462324393359,
+      "folds": [
+        0.3686462324393359
+      ],
+      "oof_balanced_accuracy": 0.3686462324393359,
+      "n_oof": 539
+    },
+    "referencia_tfidf_estilo_svc": {
+      "mean": 0.36864623243933586,
+      "folds": [
+        0.36864623243933586
+      ],
+      "oof_balanced_accuracy": 0.36864623243933586,
+      "n_oof": 539
+    },
+    "blend_jerarquico_0.6": {
+      "mean": 0.3669220945083014,
+      "folds": [
+        0.3669220945083014
+      ],
+      "oof_balanced_accuracy": 0.3669220945083014,
+      "n_oof": 539
+    },
+    "blend_jerarquico_0.2": {
+      "mean": 0.3649425287356322,
+      "folds": [
+        0.3649425287356322
+      ],
+      "oof_balanced_accuracy": 0.3649425287356322,
+      "n_oof": 539
+    },
+    "refuerzo_familia_0.4": {
+      "mean": 0.3539591315453385,
+      "folds": [
+        0.3539591315453385
+      ],
+      "oof_balanced_accuracy": 0.3539591315453385,
+      "n_oof": 539
+    },
+    "refuerzo_familia_0.6": {
+      "mean": 0.34846743295019156,
+      "folds": [
+        0.34846743295019156
+      ],
+      "oof_balanced_accuracy": 0.34846743295019156,
+      "n_oof": 539
+    },
+    "jerarquico": {
+      "mean": 0.3429757343550447,
+      "folds": [
+        0.3429757343550447
+      ],
+      "oof_balanced_accuracy": 0.3429757343550447,
+      "n_oof": 539
+    }
+  }
+}

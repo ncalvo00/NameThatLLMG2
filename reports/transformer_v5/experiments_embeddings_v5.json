@@ -1,0 +1,572 @@
+{
+  "train_sha256": "40a22ce8d88c5f46feb4637a099db815bef5f713ffe53e89dbe1b7b21de77707",
+  "model_id": "Qwen/Qwen2.5-1.5B",
+  "layers": [
+    "L14",
+    "L21",
+    "L28"
+  ],
+  "n": 2699,
+  "n_classes": 18,
+  "selected": {
+    "mode": "average",
+    "weight": 0.2
+  },
+  "pilot_candidates": [
+    {
+      "mode": "v4",
+      "weight": 0.0,
+      "full": 0.5962962962962962,
+      "stress": 0.4836061648180566,
+      "objective": 0.5399512305571764
+    },
+    {
+      "mode": "raw",
+      "weight": 0.1,
+      "full": 0.6518518518518518,
+      "stress": 0.5329760457070153,
+      "objective": 0.5924139487794335
+    },
+    {
+      "mode": "raw",
+      "weight": 0.2,
+      "full": 0.6351851851851851,
+      "stress": 0.5545591683555972,
+      "objective": 0.5948721767703911
+    },
+    {
+      "mode": "raw",
+      "weight": 0.3,
+      "full": 0.6314814814814814,
+      "stress": 0.5609583757592507,
+      "objective": 0.596219928620366
+    },
+    {
+      "mode": "raw",
+      "weight": 0.4,
+      "full": 0.6333333333333333,
+      "stress": 0.5474065500957119,
+      "objective": 0.5903699417145226
+    },
+    {
+      "mode": "centered",
+      "weight": 0.1,
+      "full": 0.6574074074074076,
+      "stress": 0.5464244811159162,
+      "objective": 0.601915944261662
+    },
+    {
+      "mode": "centered",
+      "weight": 0.2,
+      "full": 0.6518518518518519,
+      "stress": 0.5740776794681305,
+      "objective": 0.6129647656599913
+    },
+    {
+      "mode": "centered",
+      "weight": 0.3,
+      "full": 0.6425925925925926,
+      "stress": 0.5633879075972859,
+      "objective": 0.6029902500949392
+    },
+    {
+      "mode": "centered",
+      "weight": 0.4,
+      "full": 0.6296296296296295,
+      "stress": 0.5597089129442964,
+      "objective": 0.594669271286963
+    },
+    {
+      "mode": "average",
+      "weight": 0.1,
+      "full": 0.6537037037037038,
+      "stress": 0.5412586091074792,
+      "objective": 0.5974811564055915
+    },
+    {
+      "mode": "average",
+      "weight": 0.2,
+      "full": 0.6555555555555554,
+      "stress": 0.573517620961895,
+      "objective": 0.6145365882587253
+    },
+    {
+      "mode": "average",
+      "weight": 0.3,
+      "full": 0.648148148148148,
+      "stress": 0.568679164036623,
+      "objective": 0.6084136560923855
+    },
+    {
+      "mode": "average",
+      "weight": 0.4,
+      "full": 0.6351851851851851,
+      "stress": 0.5592627327776204,
+      "objective": 0.5972239589814028
+    }
+  ],
+  "oof": {
+    "baseline": 0.38040765597812576,
+    "encoder": 0.30449913000248574,
+    "embedding_raw": 0.3656176982351479,
+    "embedding_centered": 0.5071339796172011,
+    "v4": 0.5482525478498634,
+    "v5": 0.6478846631866766
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "n": 540,
+      "threshold": 0.95,
+      "full": {
+        "baseline": 0.3814814814814815,
+        "encoder": 0.29629629629629634,
+        "embedding_raw": 0.38888888888888884,
+        "embedding_centered": 0.5240740740740741,
+        "v4": 0.5962962962962962,
+        "v5": 0.6555555555555554
+      },
+      "stress_mean": {
+        "baseline": 0.3849475749922701,
+        "encoder": 0.28323414314566375,
+        "embedding_raw": 0.38245727571078136,
+        "embedding_centered": 0.49724376365943046,
+        "v4": 0.4836061648180566,
+        "v5": 0.573517620961895
+      },
+      "scenarios": [
+        {
+          "scenario": 0,
+          "n": 540,
+          "scores": {
+            "baseline": 0.3814814814814815,
+            "encoder": 0.29629629629629634,
+            "embedding_raw": 0.38888888888888884,
+            "embedding_centered": 0.5240740740740741,
+            "v4": 0.5962962962962962,
+            "v5": 0.6555555555555554
+          }
+        },
+        {
+          "scenario": 1,
+          "n": 352,
+          "scores": {
+            "baseline": 0.3591934325838426,
+            "encoder": 0.2776648159417301,
+            "embedding_raw": 0.3673283365016446,
+            "embedding_centered": 0.49872220665639744,
+            "v4": 0.4739401699095537,
+            "v5": 0.5379745822679619
+          }
+        },
+        {
+          "scenario": 2,
+          "n": 309,
+          "scores": {
+            "baseline": 0.3813400945584854,
+            "encoder": 0.27962021482136423,
+            "embedding_raw": 0.3773703467668985,
+            "embedding_centered": 0.49286355407045057,
+            "v4": 0.47877211655947277,
+            "v5": 0.5713173586736804
+          }
+        },
+        {
+          "scenario": 3,
+          "n": 340,
+          "scores": {
+            "baseline": 0.3884125553158684,
+            "encoder": 0.27187608887744114,
+            "embedding_raw": 0.3626606619659358,
+            "embedding_centered": 0.4831289195116105,
+            "v4": 0.48784632115937065,
+            "v5": 0.5914826978045369
+          }
+        },
+        {
+          "scenario": 4,
+          "n": 335,
+          "scores": {
+            "baseline": 0.4108442175108842,
+            "encoder": 0.3037754529421196,
+            "embedding_raw": 0.42246975760864647,
+            "embedding_centered": 0.5142603743992633,
+            "v4": 0.49386605164382946,
+            "v5": 0.5932958451014008
+          }
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "n": 540,
+      "threshold": 0.96,
+      "full": {
+        "baseline": 0.3666666666666667,
+        "encoder": 0.3037037037037037,
+        "embedding_raw": 0.3907407407407407,
+        "embedding_centered": 0.487037037037037,
+        "v4": 0.4981481481481482,
+        "v5": 0.6407407407407407
+      },
+      "stress_mean": {
+        "baseline": 0.37378032451129917,
+        "encoder": 0.31294426029824957,
+        "embedding_raw": 0.393915505946146,
+        "embedding_centered": 0.4679226481414671,
+        "v4": 0.45115906889231316,
+        "v5": 0.5380400406378888
+      },
+      "scenarios": [
+        {
+          "scenario": 0,
+          "n": 540,
+          "scores": {
+            "baseline": 0.3666666666666667,
+            "encoder": 0.3037037037037037,
+            "embedding_raw": 0.3907407407407407,
+            "embedding_centered": 0.487037037037037,
+            "v4": 0.4981481481481482,
+            "v5": 0.6407407407407407
+          }
+        },
+        {
+          "scenario": 1,
+          "n": 364,
+          "scores": {
+            "baseline": 0.37304627294293646,
+            "encoder": 0.3127323363399295,
+            "embedding_raw": 0.3789416491385572,
+            "embedding_centered": 0.45058365450662724,
+            "v4": 0.45128112231412554,
+            "v5": 0.5563864787317754
+          }
+        },
+        {
+          "scenario": 2,
+          "n": 280,
+          "scores": {
+            "baseline": 0.3714444324738443,
+            "encoder": 0.3335524950721029,
+            "embedding_raw": 0.408391124730994,
+            "embedding_centered": 0.4784627621228928,
+            "v4": 0.42846266236789116,
+            "v5": 0.5041805658635725
+          }
+        },
+        {
+          "scenario": 3,
+          "n": 336,
+          "scores": {
+            "baseline": 0.3688547939898722,
+            "encoder": 0.3023895898156007,
+            "embedding_raw": 0.37750325854982564,
+            "embedding_centered": 0.5087713609034026,
+            "v4": 0.4861663955108138,
+            "v5": 0.5658935361291744
+          }
+        },
+        {
+          "scenario": 4,
+          "n": 335,
+          "scores": {
+            "baseline": 0.3817757986385437,
+            "encoder": 0.3031026199653651,
+            "embedding_raw": 0.4108259913652071,
+            "embedding_centered": 0.4338728150329457,
+            "v4": 0.4387260953764222,
+            "v5": 0.5256995818270328
+          }
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "n": 540,
+      "threshold": 0.95,
+      "full": {
+        "baseline": 0.38148148148148153,
+        "encoder": 0.2888888888888889,
+        "embedding_raw": 0.3462962962962963,
+        "embedding_centered": 0.487037037037037,
+        "v4": 0.5444444444444444,
+        "v5": 0.6314814814814815
+      },
+      "stress_mean": {
+        "baseline": 0.3773957949797858,
+        "encoder": 0.29710372674989033,
+        "embedding_raw": 0.324038803954275,
+        "embedding_centered": 0.46103545257869777,
+        "v4": 0.43897380365715066,
+        "v5": 0.5427386705459176
+      },
+      "scenarios": [
+        {
+          "scenario": 0,
+          "n": 540,
+          "scores": {
+            "baseline": 0.38148148148148153,
+            "encoder": 0.2888888888888889,
+            "embedding_raw": 0.3462962962962963,
+            "embedding_centered": 0.487037037037037,
+            "v4": 0.5444444444444444,
+            "v5": 0.6314814814814815
+          }
+        },
+        {
+          "scenario": 1,
+          "n": 363,
+          "scores": {
+            "baseline": 0.3498841063095449,
+            "encoder": 0.3054229123161871,
+            "embedding_raw": 0.3267148378478788,
+            "embedding_centered": 0.500943977508305,
+            "v4": 0.42979934809613174,
+            "v5": 0.5650363666006941
+          }
+        },
+        {
+          "scenario": 2,
+          "n": 295,
+          "scores": {
+            "baseline": 0.38841977587892623,
+            "encoder": 0.2969616724355287,
+            "embedding_raw": 0.3112530691288862,
+            "embedding_centered": 0.43332005473345336,
+            "v4": 0.41597236762269435,
+            "v5": 0.5181294111359471
+          }
+        },
+        {
+          "scenario": 3,
+          "n": 345,
+          "scores": {
+            "baseline": 0.35902032568242803,
+            "encoder": 0.2810558253384828,
+            "embedding_raw": 0.34019027359234194,
+            "embedding_centered": 0.44838030080927205,
+            "v4": 0.4366960564785027,
+            "v5": 0.5554261185880747
+          }
+        },
+        {
+          "scenario": 4,
+          "n": 331,
+          "scores": {
+            "baseline": 0.4122589720482441,
+            "encoder": 0.30497449690936285,
+            "embedding_raw": 0.3179970352479931,
+            "embedding_centered": 0.4614974772637608,
+            "v4": 0.4734274424312739,
+            "v5": 0.5323627858589544
+          }
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "n": 539,
+      "threshold": 0.96,
+      "full": {
+        "baseline": 0.40197956577266925,
+        "encoder": 0.3242017879948914,
+        "embedding_raw": 0.37056194125159636,
+        "embedding_centered": 0.5322477650063857,
+        "v4": 0.5634738186462324,
+        "v5": 0.68397190293742
+      },
+      "stress_mean": {
+        "baseline": 0.3984831838680919,
+        "encoder": 0.3314699947441626,
+        "embedding_raw": 0.3659630907192387,
+        "embedding_centered": 0.4998887524360319,
+        "v4": 0.4773238029825406,
+        "v5": 0.5830991853131504
+      },
+      "scenarios": [
+        {
+          "scenario": 0,
+          "n": 539,
+          "scores": {
+            "baseline": 0.40197956577266925,
+            "encoder": 0.3242017879948914,
+            "embedding_raw": 0.37056194125159636,
+            "embedding_centered": 0.5322477650063857,
+            "v4": 0.5634738186462324,
+            "v5": 0.68397190293742
+          }
+        },
+        {
+          "scenario": 1,
+          "n": 353,
+          "scores": {
+            "baseline": 0.3893364172953545,
+            "encoder": 0.315842797800273,
+            "embedding_raw": 0.35678680914061034,
+            "embedding_centered": 0.5031883603937379,
+            "v4": 0.4630788628741845,
+            "v5": 0.5988583701967252
+          }
+        },
+        {
+          "scenario": 2,
+          "n": 290,
+          "scores": {
+            "baseline": 0.3999595823280034,
+            "encoder": 0.31675626057935996,
+            "embedding_raw": 0.349094431397063,
+            "embedding_centered": 0.49284083579405213,
+            "v4": 0.4418928956575155,
+            "v5": 0.5867874861222815
+          }
+        },
+        {
+          "scenario": 3,
+          "n": 330,
+          "scores": {
+            "baseline": 0.4343555867333195,
+            "encoder": 0.34131522369774564,
+            "embedding_raw": 0.3866229817520104,
+            "embedding_centered": 0.5024589936791313,
+            "v4": 0.4973553503796348,
+            "v5": 0.5809056644446547
+          }
+        },
+        {
+          "scenario": 4,
+          "n": 334,
+          "scores": {
+            "baseline": 0.37028114911569016,
+            "encoder": 0.35196569689927176,
+            "embedding_raw": 0.37134814058727106,
+            "embedding_centered": 0.5010668198772064,
+            "v4": 0.5069681030188277,
+            "v5": 0.5658452204889403
+          }
+        }
+      ]
+    },
+    {
+      "fold": 4,
+      "n": 540,
+      "threshold": 0.95,
+      "full": {
+        "baseline": 0.3703703703703704,
+        "encoder": 0.30925925925925934,
+        "embedding_raw": 0.33148148148148143,
+        "embedding_centered": 0.5055555555555555,
+        "v4": 0.5388888888888889,
+        "v5": 0.6277777777777778
+      },
+      "stress_mean": {
+        "baseline": 0.37652383008264634,
+        "encoder": 0.31314605382813276,
+        "embedding_raw": 0.3371698795683933,
+        "embedding_centered": 0.4669074777102225,
+        "v4": 0.48503243214644226,
+        "v5": 0.5536183013338384
+      },
+      "scenarios": [
+        {
+          "scenario": 0,
+          "n": 540,
+          "scores": {
+            "baseline": 0.3703703703703704,
+            "encoder": 0.30925925925925934,
+            "embedding_raw": 0.33148148148148143,
+            "embedding_centered": 0.5055555555555555,
+            "v4": 0.5388888888888889,
+            "v5": 0.6277777777777778
+          }
+        },
+        {
+          "scenario": 1,
+          "n": 350,
+          "scores": {
+            "baseline": 0.3555833506796106,
+            "encoder": 0.297965254898727,
+            "embedding_raw": 0.3266015753578474,
+            "embedding_centered": 0.46322632218581944,
+            "v4": 0.44543971248433134,
+            "v5": 0.5452611865761456
+          }
+        },
+        {
+          "scenario": 2,
+          "n": 294,
+          "scores": {
+            "baseline": 0.39937114542377694,
+            "encoder": 0.33307833329763153,
+            "embedding_raw": 0.34999694911975615,
+            "embedding_centered": 0.44947247629996173,
+            "v4": 0.5085474602287469,
+            "v5": 0.52404527463007
+          }
+        },
+        {
+          "scenario": 3,
+          "n": 333,
+          "scores": {
+            "baseline": 0.38559470010619434,
+            "encoder": 0.31862611632726573,
+            "embedding_raw": 0.34962522045855376,
+            "embedding_centered": 0.46789179052110086,
+            "v4": 0.5399325876337371,
+            "v5": 0.5825594185507978
+          }
+        },
+        {
+          "scenario": 4,
+          "n": 337,
+          "scores": {
+            "baseline": 0.36554612412100335,
+            "encoder": 0.30291451078890697,
+            "embedding_raw": 0.3224557733374158,
+            "embedding_centered": 0.4870393218340079,
+            "v4": 0.44620996823895376,
+            "v5": 0.5626073255783401
+          }
+        }
+      ]
+    }
+  ],
+  "mean_folds_1_4": {
+    "baseline": 0.380124521072797,
+    "encoder": 0.30651340996168586,
+    "embedding_raw": 0.35977011494252875,
+    "embedding_centered": 0.5029693486590038,
+    "v4": 0.5362388250319284,
+    "v5": 0.645992975734355
+  },
+  "mean_stress": {
+    "baseline": 0.38222614168681873,
+    "encoder": 0.3075796357532198,
+    "embedding_raw": 0.3607089111797669,
+    "embedding_centered": 0.47859961890516994,
+    "v4": 0.4672190544993007,
+    "v5": 0.5582027637585381
+  },
+  "mean_stress_1_4": {
+    "baseline": 0.3815457833604558,
+    "encoder": 0.3136660089051088,
+    "embedding_raw": 0.35527182004701324,
+    "embedding_centered": 0.47393858271660483,
+    "v4": 0.46312227691961166,
+    "v5": 0.5543740494576989
+  },
+  "elapsed_seconds": 476.2,
+  "sklearn_version": "1.6.1",
+  "notes": [
+    "V5 solo selecciona su peso y modo en fold 0, utilizando una media de puntuaci\u00f3n completa y estr\u00e9s.",
+    "Fold 0 est\u00e1 incluido en OOF; V5 se desarrolla despu\u00e9s de conocer V4. No es evaluaci\u00f3n externa ciega.",
+    "Las etiquetas de validaci\u00f3n solo se usan para evaluar y construir escenarios sint\u00e9ticos; prompt_id no interviene en la inferencia de grupos de validaci\u00f3n.",
+    "No se fuerzan tama\u00f1os de grupo ni cuotas por clase; las repeticiones est\u00e1n permitidas.",
+    "Si V4 gana el piloto, V5 conserva V4. No se garantiza mejora. No son resultados oficiales de Kaggle."
+  ],
+  "embedding_extraction_seconds": 0.0,
+  "embedding_max_len": 384,
+  "embedding_batch": 8,
+  "gpu": "Tesla T4",
+  "torch_version": "2.14.1+cu130",
+  "transformers_version": "4.57.6"
+}
